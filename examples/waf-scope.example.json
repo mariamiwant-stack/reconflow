@@ -1,0 +1,16 @@
+{
+  "authorized": false,
+  "policyUrl": "https://example.com/security-policy",
+  "maxChallengeHits": 3,
+  "delayMs": 1500,
+  "points": [
+    {
+      "name": "search",
+      "url": "https://example.com/search?q={INJ}"
+    },
+    {
+      "name": "api",
+      "url": "https://example.com/api/v1/items?filter={INJ}"
+    }
+  ]
+}

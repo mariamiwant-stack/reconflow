@@ -1,0 +1,5 @@
+https://example.com/
+https://example.com/api/v1/users
+https://example.com/api/v1/orders
+https://example.com/admin
+https://example.com/health
